@@ -57,17 +57,17 @@ const Contact = () => {
           </p>
         </div>
 
-        <div className="grid lg:grid-cols-2 gap-12 max-w-6xl mx-auto">
+        <div className="grid lg:grid-cols-2 gap-6 md:gap-8 lg:gap-12 max-w-6xl mx-auto">
           {/* Contact Information */}
           <div className={`${isVisible ? "slide-in-left" : "opacity-0"}`}>
-            <div className="bg-gradient-hero text-primary-foreground p-8 rounded-xl h-full">
+            <div className="bg-gradient-hero text-primary-foreground p-4 lg:p-8 rounded-xl h-full">
               <h3 className="text-2xl font-semibold mb-6">Get in Touch</h3>
               <p className="text-primary-foreground/90 mb-8 leading-relaxed">
                 We are committed to the highest standard in terms of client confidentiality. 
                 Please be assured that we will never sell or distribute your personal information.
               </p>
 
-              <div className="space-y-6">
+              <div className="space-y-4 md:space-y-6">
                 <div className="flex items-start space-x-4">
                   <div className="bg-accent p-3 rounded-lg flex-shrink-0">
                     <Mail className="w-6 h-6 text-accent-foreground" />
