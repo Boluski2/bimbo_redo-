@@ -52,7 +52,7 @@ const Hero = () => {
               Financial Expert & Wealth Advisor
             </span>
           </div> */}
-          <h1 className="text-5xl md:text-6xl lg:text-6xl font-bold text-primary-foreground mb-6 leading-tight">
+          <h1 className="text-4xl md:text-6xl lg:text-6xl font-bold text-primary-foreground mb-6 leading-tight">
             Transform Your Financial Dreams to Reality
           </h1>
           <p className="text-sm md:text-xl text-primary-foreground/90 mb-8 leading-relaxed">
